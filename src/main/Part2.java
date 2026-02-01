@@ -25,7 +25,7 @@ public class Part2 {
 		System.out.println("Here are the prime numbers less than or equal to your number:");
 		for (short i = 1; i <= userInput; i++) {
 			if (checkPrime(i)) {
-				System.out.print(i);
+				System.out.print(i + ", ");
 			}
 		}
 	}
